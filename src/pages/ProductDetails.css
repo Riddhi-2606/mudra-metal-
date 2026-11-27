@@ -1,0 +1,138 @@
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.back-link:hover {
+  color: var(--color-white);
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.details-visual {
+  position: sticky;
+  top: 100px;
+}
+
+.details-info {
+  padding: 3rem;
+}
+
+.details-title {
+  font-size: 2.5rem;
+  color: var(--color-white);
+  margin-bottom: 1rem;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(70, 99, 127, 0.2);
+  color: var(--color-secondary);
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(70, 99, 127, 0.3);
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+.mb-2 {
+  margin-bottom: 1rem;
+}
+
+.spec-table td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.spec-table td:first-child {
+  color: var(--color-primary-dark);
+  width: 40%;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.highlight {
+  color: var(--color-secondary);
+  font-size: 1.25rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--glass-bg-light);
+  border: 1px solid var(--glass-border);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: var(--color-primary);
+}
+
+.tag svg {
+  color: var(--color-secondary);
+}
+
+.details-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--glass-border);
+}
+
+.active-outline {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+@media screen and (max-width: 960px) {
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .details-visual {
+    position: static;
+  }
+  
+  .details-info {
+    padding: 2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .details-actions {
+    flex-direction: column;
+  }
+  
+  .details-actions button {
+    width: 100%;
+  }
+}

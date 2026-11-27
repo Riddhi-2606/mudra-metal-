@@ -1,0 +1,64 @@
+.category-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  padding: 2rem;
+  text-decoration: none;
+  min-height: 150px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.category-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 100%;
+}
+
+.category-title {
+  color: var(--color-white);
+  font-size: 1.25rem;
+  margin: 0;
+  max-width: 80%;
+  transition: transform 0.3s ease;
+}
+
+.category-icon {
+  color: var(--color-secondary);
+  background: rgba(255, 255, 255, 0.1);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.category-bg-effect {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at top right, rgba(70, 99, 127, 0.2), transparent 70%);
+  z-index: 1;
+  transition: all 0.5s ease;
+}
+
+.category-card:hover .category-title {
+  transform: translateX(10px);
+}
+
+.category-card:hover .category-icon {
+  background: var(--color-secondary);
+  color: var(--color-white);
+  transform: rotate(-45deg);
+}
+
+.category-card:hover .category-bg-effect {
+  background: radial-gradient(circle at top right, rgba(70, 99, 127, 0.4), transparent 80%);
+}

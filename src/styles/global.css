@@ -1,0 +1,215 @@
+:root {
+  /* Premium Industrial Metallic Colors */
+  --color-primary: #e8eef2;      /* Bright metallic silver */
+  --color-primary-dark: #a2b1c6; /* Deep steel */
+  --color-secondary: #00d2ff;    /* Vibrant cyan/blue accent for WOW factor */
+  --color-secondary-hover: #00a3cc;
+  --color-dark: #0f1115;         /* Ultra dark metallic base */
+  --color-darker: #08090a;       /* Pitch dark */
+  --color-light: #f5f8fa;
+  --color-white: #ffffff;
+  --color-accent: #00ff88;       /* Neon green for WhatsApp/Actions */
+  
+  /* Dynamic Backgrounds & Textures */
+  --bg-gradient: radial-gradient(circle at 50% 0%, #1a1f26 0%, #08090a 100%);
+  --metal-texture: url('data:image/svg+xml;utf8,<svg width="6" height="6" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="6" fill="none"/><path d="M0 0l6 6M-1 5l6 6M5 -1l6 6" stroke="rgba(255,255,255,0.015)" stroke-width="1"/></svg>');
+  --brushed-metal: repeating-linear-gradient(45deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 3px), repeating-linear-gradient(-45deg, rgba(0,0,0,0.03) 0px, rgba(0,0,0,0.03) 1px, transparent 1px, transparent 3px);
+  --metallic-shine: linear-gradient(105deg, transparent 20%, rgba(0, 210, 255, 0.15) 25%, transparent 30%);
+
+  /* Premium Glassmorphism */
+  --glass-bg: rgba(15, 17, 21, 0.65);
+  --glass-bg-light: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-border-hover: rgba(0, 210, 255, 0.5);
+  
+  /* Intense Shadows & Glows */
+  --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 10px 20px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255,255,255,0.1);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255,255,255,0.1);
+  --shadow-glow: 0 0 25px rgba(0, 210, 255, 0.3);
+
+  /* Typography */
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Rajdhani', sans-serif;
+  
+  /* Layout */
+  --max-width: 1200px;
+  --navbar-height: 80px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-gradient);
+  background-image: var(--metal-texture), var(--brushed-metal), var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--color-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Layout Utilities */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  margin-top: var(--navbar-height);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Section Common */
+.section {
+  padding: 5rem 0;
+}
+
+.section-dark {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* Glass Card Utility */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: var(--glass-border-hover);
+  box-shadow: var(--shadow-glow);
+  transform: translateY(-2px);
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--color-primary-dark);
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: var(--glass-bg-light);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+  color: var(--color-white);
+  font-family: var(--font-body);
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 0 2px rgba(70, 99, 127, 0.3);
+}
+
+/* Table Styles */
+.table-container {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.styled-table th {
+  background: rgba(255, 255, 255, 0.03);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.styled-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+/* Shimmer Loading */
+.shimmer {
+  background: linear-gradient(90deg, 
+    var(--glass-bg-light) 0px, 
+    rgba(255,255,255,0.1) 40px, 
+    var(--glass-bg-light) 80px);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}

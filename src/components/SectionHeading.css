@@ -1,0 +1,51 @@
+.section-heading {
+  margin-bottom: 3rem;
+}
+
+.align-center {
+  text-align: center;
+}
+
+.align-left {
+  text-align: left;
+}
+
+.align-center .heading-line {
+  margin: 1rem auto 0;
+}
+
+.align-left .heading-line {
+  margin: 1rem 0 0;
+}
+
+.heading-title {
+  font-size: 2.5rem;
+  color: var(--color-white);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.heading-subtitle {
+  color: var(--color-primary-dark);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.align-left .heading-subtitle {
+  margin: 0;
+}
+
+.heading-line {
+  width: 60px;
+  height: 4px;
+  background: var(--color-secondary);
+  border-radius: 2px;
+}
+
+@media screen and (max-width: 768px) {
+  .heading-title {
+    font-size: 2rem;
+  }
+}
